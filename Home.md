@@ -7,3 +7,4 @@
 * [Linux](Linux)
 * [VirtualBox](VirtualBox)
 * [python](python)
+* [ruby](ruby)
