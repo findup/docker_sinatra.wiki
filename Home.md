@@ -6,3 +6,4 @@
 * Mac
 * [Linux](Linux)
 * [VirtualBox](VirtualBox)
+* [python](python)
