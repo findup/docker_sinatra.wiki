@@ -8,3 +8,4 @@
 * [VirtualBox](VirtualBox)
 * [python](python)
 * [ruby](ruby)
+* [Qt](Qt)
